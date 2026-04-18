@@ -1,0 +1,33 @@
+description: Ultralytics YOLOv8s model trained on /home/siton02/crf/back/crf/datasets/JPEGImages/data.yaml
+author: Ultralytics
+date: '2025-06-05T15:21:56.394227'
+version: 8.2.50
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: A1
+  1: A2
+  2: A3
+  3: A4
+  4: A5
+  5: A6
+  6: A7
+  7: A8
+  8: A9
+  9: A10
+  10: A11
+  11: A12
+  12: A13
+  13: A14
+  14: A15
+  15: A16
+  16: A17
+  17: A18
+  18: A19
+  19: A20
